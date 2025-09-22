@@ -1,0 +1,17 @@
+Getting started 
+
++ pip install clearml
+
+
++ clearml-init
+
+Complete the clearml configuration information as prompted.
+api {
+  web_server: http://localhost:8080/
+  api_server: http://localhost:8008
+  files_server: http://localhost:8081
+  credentials {
+    "access_key" = "LSV9131P1L0C0HWR71TXB1XE48T3D2"
+    "secret_key" = "VbhkFvh23VEbfYKiwkyugPBSKuUOKGtTRJkUvt6yxcp-DJ3Y0F49ygyzb58KhAjy8eI"
+  }
+}
